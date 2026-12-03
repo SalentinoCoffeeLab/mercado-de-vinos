@@ -567,7 +567,7 @@ footer .meta{flex-direction:column;gap:2px}
       <div class="field"><span>Caf&eacute; Caturra Lavado 250 g <em class="tier" id="tierCafe" style="font-style:normal">Inicial</em></span>
         <div class="qty">
           <button type="button" id="cafeMinus" aria-label="Restar unidad">&minus;</button>
-          <input id="cafeQty" type="number" inputmode="numeric" min="0" max="999" value="30" aria-label="Unidades caf&eacute;">
+          <input id="cafeQty" type="number" inputmode="numeric" min="0" max="999" value="0" aria-label="Unidades caf&eacute;">
           <button type="button" id="cafePlus" aria-label="Sumar unidad">+</button>
         </div>
         <p class="tnote small" style="margin-top:6px">Ponga 0 si no desea este producto.</p>
@@ -588,7 +588,7 @@ footer .meta{flex-direction:column;gap:2px}
       </div>
     </div>
     <div class="label inv receipt" aria-live="polite">
-      <div class="row"><span>Productos</span><span id="rCount">30 un.</span></div>
+      <div class="row"><span>Productos</span><span id="rCount">0 un.</span></div>
       <div class="row tot"><span>Total</span><span id="rTot">$0</span></div>
       <div class="row dep"><span>Anticipo 50%</span><span id="rDep">$0</span></div>
       <details class="more">
@@ -636,7 +636,7 @@ footer .meta{flex-direction:column;gap:2px}
 
 <nav class="dock" aria-label="Acceso r&aacute;pido">
   <a class="sum" href="#pedido">Su pedido<b id="dockTot">$0</b></a>
-  <a class="btn" id="waDock" href="#" target="_blank" rel="noopener">Hacer pedido</a>
+  <a class="btn" href="#pedido">Hacer pedido</a>
 </nav>
 
 <script>
@@ -731,7 +731,6 @@ footer .meta{flex-direction:column;gap:2px}
     var waLink = wa(lines.join("\n"));
     $("waOrder").href = waLink;
     if($("waOrderClose")) $("waOrderClose").href = waLink;
-    if($("waDock")) $("waDock").href = waLink;
   }
 
   /* Qty buttons */
