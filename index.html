@@ -564,7 +564,7 @@ footer .meta{flex-direction:column;gap:2px}
 
 <nav class="dock" aria-label="Acceso r&aacute;pido">
   <a class="sum" href="#pedido">Su pedido<b id="dockTot">$0</b></a>
-  <a class="btn" href="#pedido">Hacer pedido</a>
+  <a class="btn" id="waDock" href="#" target="_blank" rel="noopener">Hacer pedido</a>
 </nav>
 
 <script>
@@ -659,6 +659,7 @@ footer .meta{flex-direction:column;gap:2px}
     var waLink = wa(lines.join("\n"));
     $("waOrder").href = waLink;
     if($("waOrderClose")) $("waOrderClose").href = waLink;
+    if($("waDock")) $("waDock").href = waLink;
   }
 
   /* Qty buttons */
